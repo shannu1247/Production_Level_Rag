@@ -1,0 +1,42 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.production
+
+# Vector database (generated, not source)
+chroma_db/
+
+# Logs (generated at runtime)
+logs/
+
+# Uploaded documents (user data, not source)
+data/raw/
+
+# Evaluation outputs
+evaluation/datasets/
+reports/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# pytest
+.pytest_cache/
+htmlcov/
+.coverage

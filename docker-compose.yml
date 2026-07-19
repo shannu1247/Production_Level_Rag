@@ -1,0 +1,45 @@
+# ============================================================
+# WHAT IS DOCKER COMPOSE?
+#   Docker Compose lets you define and run multi-container apps
+#   with a single file. Instead of typing long `docker run`
+#   commands, you just run: `docker compose up`
+#
+# HOW TO USE:
+#   docker compose up          # Start the app
+#   docker compose up -d       # Start in background (detached)
+#   docker compose down        # Stop everything
+#   docker compose logs -f     # Watch live logs
+# ============================================================
+
+services:
+  # --- The RAG Application ---
+  rag-app:
+    # Build from the Dockerfile in the current directory
+    build: .
+
+    # Map container ports to your machine's ports
+    # Format: "your_machine:container"
+    ports:
+      - "8000:8000"   # FastAPI API  → http://localhost:8000/docs
+      - "8501:8501"   # Streamlit UI → http://localhost:8501
+
+    # Load environment variables from .env file
+    # This is where your API keys live (GEMINI_API_KEY, etc.)
+    env_file:
+      - .env
+
+    # Additional environment variables
+    environment:
+      - LOG_FORMAT=json          # Use structured JSON logging in Docker
+      - LOG_LEVEL=INFO
+
+    # Volumes = shared folders between your machine and the container
+    # Changes in these folders persist even if the container is deleted
+    volumes:
+      - ./chroma_db:/app/chroma_db   # Vector database persists
+      - ./data:/app/data              # Uploaded documents persist
+      - ./logs:/app/logs              # Logs persist
+      - ./reports:/app/reports        # Evaluation reports persist
+
+    # Restart policy: restart the container if it crashes
+    restart: unless-stopped
