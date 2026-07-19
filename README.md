@@ -189,8 +189,8 @@ PRODUCTION_LEVEL_RAG/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/kunalnishad115/PRODUCTION_LEVEL_RAG.git
-cd PRODUCTION_LEVEL_RAG
+git clone https://github.com/shannu1247/Production_Level_Rag.git
+cd Production_Level_Rag
 
 # 2. Create virtual environment
 python -m venv .venv
