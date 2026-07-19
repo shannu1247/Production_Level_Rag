@@ -350,23 +350,5 @@ Reports are saved to `reports/evaluation_report.json`.
 - [ ] Load testing and benchmarks
 - [ ] Streaming responses for long answers
 
----
-
-## 🙏 Acknowledgements
-
-Inspired by a RAG project ideas video by [Aishwarya Srinivasan](https://www.linkedin.com/in/aishwarya-srinivasan), whose explanation made this concept approachable enough to build end-to-end.
-
----
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
----
-
-## 📬 Contact
-
-Built by **Kunal Nishad**
-🔗 GitHub: [kunalnishad115](https://github.com/kunalnishad115)
 
 If you found this useful, consider ⭐ starring the repo!
